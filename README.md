@@ -12,8 +12,8 @@ while (true) {
   think();     // Strategy & Vision
   plan();      // Architecture & Roadmap
   build();     // Engineering & Implementation
-  deliver();   // Deployment & GTM
-  scale();     // Growth & Optimization
+  deliver();   // Deployment
+  scale();     // Growth
   innovate();  // Disruption & Evolution
 
 }
@@ -37,7 +37,7 @@ I believe great architecture is invisible. It enables speed, absorbs change, and
 
 **Platforms I Architect On:**
 
-| Integration | AI & Agents | Cloud |
+| Integration | AI & Agents | Cloud | Automation |Data Engineering
 |:---:|:---:|:---:|
 | MuleSoft | Microsoft Copilot | Azure |
 | SnapLogic | Salesforce Agentforce | AWS |
@@ -61,7 +61,7 @@ DevOps       → GitHub Actions · Azure DevOps · Docker · Terraform
 
 ---
 
-### 🚀 `deliver()` — Deployment & GTM
+### 🚀 `deliver()` — Deployment 
 
 Shipping is a feature. I care about CI/CD pipelines, blue-green deployments, and getting working software into users' hands — not slide decks about working software.
 
@@ -93,8 +93,8 @@ I'm currently deep in the **enterprise AI agent space** — exploring how organi
 
 ### Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vikram)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vikram)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in/vikram](https://www.linkedin.com/in/vikram-k-9a9a314/))
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/markivkc25)
 
 ---
 
